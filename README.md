@@ -1,0 +1,1 @@
+# QA---Profissionais-de-Sa-de-testes-funcionais-e-automa-o
