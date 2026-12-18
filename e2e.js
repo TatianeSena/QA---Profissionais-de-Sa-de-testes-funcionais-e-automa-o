@@ -1,1 +1,1 @@
-// suporte global (vazio por enquanto)
+cypress/support/e2e.js
