@@ -365,7 +365,7 @@ Documentar defeitos encontrados e os respectivos resultados esperados.
 
 Repositório: https://github.com/TatianeSena/QA---Profissionais-de-Sa-de-testes-funcionais-e-automa-o
 
-Documentação no Notion: INSIRA O LINK PÚBLICO
+Documentação no Notion: (https://app.notion.com/p/QA-Profissionais-de-Sa-de-documenta-o-de-testes-43870916b10281e1b867d61c5cb54021?source=copy_link)
 
 Cypress: https://docs.cypress.io/
 
