@@ -1,0 +1,6 @@
+{
+  "name": "cypress-cadastro-simples",
+  "private": true,
+  "scripts": { "abrir": "cypress open", "testar": "cypress run" },
+  "devDependencies": { "cypress": "16.5.0" }
+}
